@@ -1,6 +1,6 @@
 import { Breadcrumbs } from "@/components/seo";
 import type { Metadata } from "next";
-import { CONTACT_EMAIL, SITE_NAME, UPDATED } from "@/lib/site-config";
+import { CONTACT_EMAIL, SITE_NAME } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -13,11 +13,13 @@ export default function Page() {
     <div className="mx-auto max-w-3xl space-y-4 leading-relaxed [&_h2]:pt-4 [&_h2]:text-xl [&_h2]:font-bold [&_ul]:list-disc [&_ul]:pl-6">
       <Breadcrumbs trail={[{ name: "Privacy Policy", path: "/privacy-policy" }]} />
       <h1 className="text-3xl font-extrabold text-ink">Privacy Policy</h1>
-      <p>Effective {UPDATED}. This policy explains what happens to information when you use {SITE_NAME}.</p>
+      <p>Effective December 30, 2026. This policy explains what happens to information when you use {SITE_NAME}.</p>
       <h2>Calculator inputs</h2>
       <p>Calculations run in your browser. We do not receive or store the income or expense figures you enter. When you move between calculators, some values are placed in the page address so they can be carried over; that address can appear in your browser history, in hosting logs and to advertising services on the page.</p>
       <h2>Information collected automatically</h2>
       <p>Our hosting provider may process IP address, browser type, device information and pages requested to deliver and protect the site.</p>
+      <h2>Analytics</h2>
+      <p>We use Cloudflare Web Analytics to see how the site is used and how fast it loads. It is privacy-first analytics that does not use cookies or local storage and does not track you across websites. Read <a className="link" href="https://www.cloudflare.com/web-analytics/" rel="noopener noreferrer">about Cloudflare Web Analytics</a>.</p>
       <h2>Contact messages</h2>
       <p>The contact form opens your own email app. We receive your address and message only if you send it, and use them to reply.</p>
       <h2>Cookies and Google AdSense</h2>
