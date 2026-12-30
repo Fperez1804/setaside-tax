@@ -1,7 +1,7 @@
 // Change these two before launch: your real domain and an inbox you actually read.
 // SITE_URL drives canonicals, sitemap, robots and structured data.
 export const SITE_URL = "https://workers.dev";
-export const CONTACT_EMAIL = "contact@example.com";
+export const CONTACT_EMAIL = "setaside.tax.help@gmail.com";
 export const SITE_NAME = "SetAside";
 export const TAX_YEAR = 2027;
 export const UPDATED = "December 29, 2026";
