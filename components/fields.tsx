@@ -23,7 +23,7 @@ export function Slider({ label, value, onChange, max, step = 500, min = 0, money
           />
         </span>
       </div>
-      <input type="range" aria-label={`${label} slider`} className="w-full" style={{ "--fill": `${max > min ? ((Math.min(value, max) - min) / (max - min)) * 100 : 0}%` } as React.CSSProperties} min={min} max={max} step={step} value={Math.min(value, max)} onChange={(e) => onChange(Number(e.target.value))} />
+      <input type="range" aria-label={`${label} slider`} aria-valuetext={money ? usd(value) : value.toLocaleString("en-US")} className="w-full" style={{ "--fill": `${max > min ? ((Math.min(value, max) - min) / (max - min)) * 100 : 0}%` } as React.CSSProperties} min={min} max={max} step={step} value={Math.min(value, max)} onChange={(e) => onChange(Number(e.target.value))} />
       {hint && <p className="text-sm text-soft">{hint}</p>}
     </div>
   );
